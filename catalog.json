@@ -44,7 +44,7 @@
         "en": "Western horror extraction shooter. Ash Creek, 1894.",
         "de": "Western-Horror-Extraction-Shooter. Ash Creek, 1894."
       },
-      "manifest_url": "",
+      "manifest_url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/launcher.json",
       "allowed_prefixes": [
         "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/",
         "https://github.com/AuroraSkylines/extraction-releases/"
