@@ -94,7 +94,7 @@
         "en": "Cozy pixel survival: gather, build, farm, explore.",
         "de": "Gemütliches Pixel-Survival: sammeln, bauen, farmen, erkunden."
       },
-      "manifest_url": "",
+      "manifest_url": "https://raw.githubusercontent.com/AuroraSkylines/Wildborn-Releases/main/launcher.json",
       "allowed_prefixes": [
         "https://raw.githubusercontent.com/AuroraSkylines/Wildborn-Releases/",
         "https://github.com/AuroraSkylines/Wildborn-Releases/"
@@ -121,7 +121,7 @@
         "en": "Post-apocalyptic co-op survival in a ruined city.",
         "de": "Postapokalyptisches Koop-Survival in einer zerstörten Stadt."
       },
-      "manifest_url": "",
+      "manifest_url": "https://raw.githubusercontent.com/AuroraSkylines/Scrapline-Releases/main/launcher.json",
       "allowed_prefixes": [
         "https://raw.githubusercontent.com/AuroraSkylines/Scrapline-Releases/",
         "https://github.com/AuroraSkylines/Scrapline-Releases/"
