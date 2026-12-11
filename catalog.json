@@ -1,0 +1,156 @@
+{
+  "_doc": "Aurora Launcher catalog (format 2, scripts/core/catalog_rules.gd). Lives at Aurora-Launcher-Release/main/catalog.json; data/catalog.json is the copy inside the launcher. manifest_url empty = only scan, PLAY and play time (no download yet).",
+  "format": 2,
+  "allowed_prefixes": [
+    "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/",
+    "https://github.com/AuroraSkylines/Aurora-Launcher-Release/"
+  ],
+  "games": [
+    {
+      "id": "elmiral",
+      "name": "Elmiral",
+      "order": 10,
+      "engine": "Godot",
+      "accent": "#a070ff",
+      "tagline": {
+        "en": "Pixel action RPG: dungeons, bosses and co-op with friends.",
+        "de": "Pixel-Action-RPG: Dungeons, Bosse und Koop mit Freunden."
+      },
+      "manifest_url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Release/main/launcher.json",
+      "allowed_prefixes": [
+        "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Release/",
+        "https://github.com/AuroraSkylines/Elmiral-Release/"
+      ],
+      "exe": "Elmiral.exe",
+      "args": [],
+      "detect": {
+        "uninstall_keys": [
+          "{7DE39734-EEA8-4738-9571-4603E467A1B2}_is1"
+        ],
+        "paths": [
+          "%LOCALAPPDATA%\\Programs\\Elmiral",
+          "%PROGRAMFILES%\\Elmiral"
+        ]
+      },
+      "save_dir": "%APPDATA%\\Elmiral"
+    },
+    {
+      "id": "dustwake",
+      "name": "Dustwake",
+      "order": 20,
+      "engine": "Unity",
+      "accent": "#e0703a",
+      "tagline": {
+        "en": "Western horror extraction shooter. Ash Creek, 1894.",
+        "de": "Western-Horror-Extraction-Shooter. Ash Creek, 1894."
+      },
+      "manifest_url": "",
+      "allowed_prefixes": [
+        "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/",
+        "https://github.com/AuroraSkylines/extraction-releases/"
+      ],
+      "exe": "Dustwake.exe",
+      "args": [],
+      "detect": {
+        "uninstall_keys": [],
+        "paths": [
+          "%LOCALAPPDATA%\\Programs\\Dustwake"
+        ]
+      },
+      "save_dir": "%USERPROFILE%\\AppData\\LocalLow\\Dustwake\\Dustwake"
+    },
+    {
+      "id": "damit",
+      "name": "DAMN IT!",
+      "order": 30,
+      "engine": "Unity",
+      "accent": "#3fb0e0",
+      "tagline": {
+        "en": "Four idiots. One dam. Zero qualifications. Co-op for 1-4.",
+        "de": "Vier Idioten. Ein Damm. Null Ahnung. Koop für 1-4."
+      },
+      "manifest_url": "https://raw.githubusercontent.com/AuroraSkylines/DAMIT-Releases/main/launcher.json",
+      "allowed_prefixes": [
+        "https://raw.githubusercontent.com/AuroraSkylines/DAMIT-Releases/",
+        "https://github.com/AuroraSkylines/DAMIT-Releases/"
+      ],
+      "exe": "DamIt.exe",
+      "args": [],
+      "detect": {
+        "uninstall_keys": [],
+        "paths": [
+          "%LOCALAPPDATA%\\Programs\\DAMIT"
+        ]
+      },
+      "save_dir": ""
+    },
+    {
+      "id": "wildborn",
+      "name": "Wildborn",
+      "order": 40,
+      "engine": "Godot",
+      "accent": "#7cc35a",
+      "tagline": {
+        "en": "Cozy pixel survival: gather, build, farm, explore.",
+        "de": "Gemütliches Pixel-Survival: sammeln, bauen, farmen, erkunden."
+      },
+      "manifest_url": "",
+      "allowed_prefixes": [
+        "https://raw.githubusercontent.com/AuroraSkylines/Wildborn-Releases/",
+        "https://github.com/AuroraSkylines/Wildborn-Releases/"
+      ],
+      "exe": "game/Wildborn.exe",
+      "args": [],
+      "detect": {
+        "uninstall_keys": [
+          "Wildborn"
+        ],
+        "paths": [
+          "%LOCALAPPDATA%\\Programs\\Wildborn"
+        ]
+      },
+      "save_dir": "%APPDATA%\\Wildborn"
+    },
+    {
+      "id": "scrapline",
+      "name": "Scrapline",
+      "order": 50,
+      "engine": "Godot",
+      "accent": "#d0a23a",
+      "tagline": {
+        "en": "Post-apocalyptic co-op survival in a ruined city.",
+        "de": "Postapokalyptisches Koop-Survival in einer zerstörten Stadt."
+      },
+      "manifest_url": "",
+      "allowed_prefixes": [
+        "https://raw.githubusercontent.com/AuroraSkylines/Scrapline-Releases/",
+        "https://github.com/AuroraSkylines/Scrapline-Releases/"
+      ],
+      "exe": "Scrapline.exe",
+      "args": [],
+      "detect": {
+        "uninstall_keys": [
+          "{3F6B2C1A-8E4D-4B7A-9C55-2D1E0A7F6B93}_is1"
+        ],
+        "paths": [
+          "%LOCALAPPDATA%\\Programs\\Scrapline",
+          "%PROGRAMFILES%\\Scrapline"
+        ]
+      },
+      "save_dir": "%APPDATA%\\Scrapline"
+    }
+  ],
+  "launcher": {
+    "version": "2.0.0",
+    "files": [
+      {
+        "path": "AuroraLauncher.exe",
+        "size": 106269752,
+        "sha256": "6b1084af41ce8f00c9d3325f0e34494c61157a3af59733f8f71e265218f4960d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.0.0/AuroraLauncher.exe.gz",
+        "packed_size": 38494357,
+        "packed_sha256": "3c3b936c27d278d47a5d993c2335a5387b33585534694f5c0a885cdba6b5ed84"
+      }
+    ]
+  }
+}
