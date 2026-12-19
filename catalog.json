@@ -141,15 +141,263 @@
     }
   ],
   "launcher": {
-    "version": "2.0.5",
+    "version": "2.1.0",
     "files": [
       {
         "path": "AuroraLauncher.exe",
-        "size": 106278872,
-        "sha256": "0eeb26f4e135876e5b5817993359de50e9f519a9dca55460368e752cf795d21a",
-        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.0.5/AuroraLauncher.exe.gz",
-        "packed_size": 38502144,
-        "packed_sha256": "127bf4bbf4fe7e2df1f3d1fd6a3e77d0d3dc3a25b8ab84b864ed48823cf8f62f"
+        "size": 2155008,
+        "sha256": "fe379e81d0e4c41529d2c04d4aa5dd4f55969cc4c0f599ee0bde992723baa2cb",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/bridge/AuroraLauncher.exe.gz",
+        "packed_size": 915358,
+        "packed_sha256": "05f6d10ddd8e00c080f2e70f410f723ed808dd28f4f6beab8937e5a28a39983d"
+      },
+      {
+        "path": "aurora_next/part00",
+        "size": 3500000,
+        "sha256": "e2969e5121db225832f3d0de194bd6d3c2cd9d900cdc30b65e44dbe77f936aba",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part00.gz",
+        "packed_size": 1614998,
+        "packed_sha256": "6ff42918973ad3577feb37941eb5c5f9925a971c0edf442260455694ce0dfe87"
+      },
+      {
+        "path": "aurora_next/part01",
+        "size": 3500000,
+        "sha256": "8a48472322b94d12724d68de21e3e849bc63576e1460358fc48f056e1d02b8bc",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part01.gz",
+        "packed_size": 1563374,
+        "packed_sha256": "446c1597cad9fc57e796413a53ae5889189916de455012bfae0e7853c9cf05c5"
+      },
+      {
+        "path": "aurora_next/part02",
+        "size": 3500000,
+        "sha256": "8db29eb45aef23b4db4e68b7b99e649205da689bfa3542e554b11c2a9432268d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part02.gz",
+        "packed_size": 1215812,
+        "packed_sha256": "103f51c350999da4b376564eb25e3348649d1f8ba4607b226695f9548982df17"
+      },
+      {
+        "path": "aurora_next/part03",
+        "size": 3500000,
+        "sha256": "300b3ba591b62714ee43c745601a80eec51f0fba095a1f04276fd4b48c2b9b4f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part03.gz",
+        "packed_size": 1607022,
+        "packed_sha256": "300e5c492187afa6a9fa09728f784d0b9d284a74e630369926ccbb83bc86829d"
+      },
+      {
+        "path": "aurora_next/part04",
+        "size": 3500000,
+        "sha256": "6cdbaaf2033d8766ba8679639d1c1cc4ac550c674bad3cf4349081e04ce60aea",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part04.gz",
+        "packed_size": 1491202,
+        "packed_sha256": "50359176916887c65b1562679052621a5bdb83b7736ac7de3b838ceb583f5d5c"
+      },
+      {
+        "path": "aurora_next/part05",
+        "size": 3500000,
+        "sha256": "3d35d1b0075a9699eeefe25806da60198144647c85e336c9a5884a4817325809",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part05.gz",
+        "packed_size": 1520289,
+        "packed_sha256": "6ffbfd8ed125209f224abe90ac033c5199e485ed66690f80ab980f54e5cab564"
+      },
+      {
+        "path": "aurora_next/part06",
+        "size": 3500000,
+        "sha256": "4f10473845063ef7bacf73f7cc449fbfc10febeefdd70ac8f3a1bff634cc08f5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part06.gz",
+        "packed_size": 1585448,
+        "packed_sha256": "73e99f33466161035d93a98abfb5c2f15728e89bb8d4be96cf79de1b88b69dc4"
+      },
+      {
+        "path": "aurora_next/part07",
+        "size": 3500000,
+        "sha256": "07930dbbe60338f226548984ea17e8a32488634659dd1566447e2f7b71c979c9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part07.gz",
+        "packed_size": 1453970,
+        "packed_sha256": "ddf4cfe60f638f75614ca6a97a39664ea066e4bbc8196e1c88f4e088fc21ea8a"
+      },
+      {
+        "path": "aurora_next/part08",
+        "size": 3500000,
+        "sha256": "06518ce0379bb13d159de539320dce86a3c4c9886370a38a3ac3f16ebf9969da",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part08.gz",
+        "packed_size": 1418926,
+        "packed_sha256": "949fdd4cbb08199123f6a0c4d27d7f1579004360f68a6ed62053d0ed41ce2da2"
+      },
+      {
+        "path": "aurora_next/part09",
+        "size": 3500000,
+        "sha256": "7a8bb7d944282c51425b6d8a2fd4690555c4f9b6493dda9d9a28cbb48efb2e56",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part09.gz",
+        "packed_size": 1376573,
+        "packed_sha256": "10d71cf000f0cc179a8b294341b13f5a510988c947db5c9a45708017aa6137ce"
+      },
+      {
+        "path": "aurora_next/part10",
+        "size": 3500000,
+        "sha256": "8870a4772498814d280f745e9d7881f02ab6de941c49759fb09a3418ff417465",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part10.gz",
+        "packed_size": 1389630,
+        "packed_sha256": "ae86b3e6cd0b8a7ebae59ed8e7bf6c7e7e1f26fb080374350a5d48164bc93f7a"
+      },
+      {
+        "path": "aurora_next/part11",
+        "size": 3500000,
+        "sha256": "30690e98c12f6e3508fbecf38bea0d43b973c8b9037d89749c46598f7a9166b7",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part11.gz",
+        "packed_size": 1486421,
+        "packed_sha256": "0e4fc01cfe3a4b581c5c126bf379170596a0cbbf15af0363b1a5f46899a384ee"
+      },
+      {
+        "path": "aurora_next/part12",
+        "size": 3500000,
+        "sha256": "ee3411ad5268a3ac4601ba5dfb1b1f53bae854d39aa09ce1ca9c2784543bc6e5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part12.gz",
+        "packed_size": 1432798,
+        "packed_sha256": "24bcc136f31073e4c9cd84adbb5738700e5ec9617ddddc993634fe6a5881ef34"
+      },
+      {
+        "path": "aurora_next/part13",
+        "size": 3500000,
+        "sha256": "7c1005a22815545f41baf3823329f23dff990ccc703ed041f981ce4155eb5a99",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part13.gz",
+        "packed_size": 1209242,
+        "packed_sha256": "a7abf709736b493d9854ba381480c563556dc9d870aaafd9800ca9592e5dc08d"
+      },
+      {
+        "path": "aurora_next/part14",
+        "size": 3500000,
+        "sha256": "f1153973fba643d4823439690952bbfbaf8cae9dcf2dd0bb5a4dbb26cb7dc8ff",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part14.gz",
+        "packed_size": 1504019,
+        "packed_sha256": "d2c57b9fd2acbcf7ca11119ffc81ae6977883e7f4b8a70499b7f3d2371b085eb"
+      },
+      {
+        "path": "aurora_next/part15",
+        "size": 3500000,
+        "sha256": "639bd0b8f8bd235fed6c43d6b1ba2d1237da835f75353c14283181d7e8694216",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part15.gz",
+        "packed_size": 1720080,
+        "packed_sha256": "d1ef3f52395041b96434a36adc7966702bc27d1587c85ca909e6523ac971e44c"
+      },
+      {
+        "path": "aurora_next/part16",
+        "size": 3500000,
+        "sha256": "7f27c1138d69e304c7ec903e3d514467739f4d6e8089d0f3776d523e0911ede1",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part16.gz",
+        "packed_size": 1324881,
+        "packed_sha256": "99bdcbdbffaee87a41d1a2801ecdba4e6b6ef95963e8b14c9cb0ec4ea5216100"
+      },
+      {
+        "path": "aurora_next/part17",
+        "size": 3500000,
+        "sha256": "0728ecaea8d4da23ce3e6c3b497165535c9b2e539387d6ecd8b135a6d413f8ab",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part17.gz",
+        "packed_size": 1464191,
+        "packed_sha256": "529ee2b9cc8d7c979e8ef32385e703284e9dab9320e099d511d8833dc2b97043"
+      },
+      {
+        "path": "aurora_next/part18",
+        "size": 3500000,
+        "sha256": "051e935c123051bdade9c42649292d29a7c8e873932533df89f5cda573eaf767",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part18.gz",
+        "packed_size": 1281285,
+        "packed_sha256": "aa9d7abda71b0ea3b24d6408255c9ee4bee102c84c1e538fd74dd7fcc558a526"
+      },
+      {
+        "path": "aurora_next/part19",
+        "size": 3500000,
+        "sha256": "6f0062a2bacae6e90747f35c3fe99455ba35d91aa09a0709ff0747f73f46e625",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part19.gz",
+        "packed_size": 1173326,
+        "packed_sha256": "214bc425fbe221c9d0ce40d347fa5116c2ebae4ce95a2e30910e8d76047c498e"
+      },
+      {
+        "path": "aurora_next/part20",
+        "size": 3500000,
+        "sha256": "1c28f1743d3a79c78bed14f7f4c614ef227cd95a45728c104c389493369bb085",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part20.gz",
+        "packed_size": 1146551,
+        "packed_sha256": "d560af01636bb835ba00d58492b6d4b3029569bd301c82e8cdf50465c1f82228"
+      },
+      {
+        "path": "aurora_next/part21",
+        "size": 3500000,
+        "sha256": "af876ac1ebe8c1736413624d9fe8251118fb0ccb20c58eb17a5722261a036915",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part21.gz",
+        "packed_size": 922952,
+        "packed_sha256": "d656a2996914a3cc3bcfc90e5e939f74cd9af97e9ccf973a6b955a3783ad7135"
+      },
+      {
+        "path": "aurora_next/part22",
+        "size": 3500000,
+        "sha256": "c002f0edbb6d6ae3fbe244198fa371fcf6358b7cb40ae5fefa03102a6a91da0d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part22.gz",
+        "packed_size": 1081178,
+        "packed_sha256": "964249f8ed35c26dfb16168d27aef66942f5e50e8de3fcaa845dd07c8cd08e2d"
+      },
+      {
+        "path": "aurora_next/part23",
+        "size": 3500000,
+        "sha256": "d3253452433d032be92c32fdc2d91957b1d944226a4895b2c4a593104b5b8991",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part23.gz",
+        "packed_size": 1157331,
+        "packed_sha256": "dabb2c09be3011633263c656a42b27807b5289b824ff3398a6003d56d64aba50"
+      },
+      {
+        "path": "aurora_next/part24",
+        "size": 3500000,
+        "sha256": "7f3df79efba4726e3f8a7f72d1099ddad9764f30168386b67e38e9b2a5db6ecc",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part24.gz",
+        "packed_size": 841658,
+        "packed_sha256": "dd04c3f1d47942ae1384e80186e5218e86d0df68970321f7d0e992ff017b1144"
+      },
+      {
+        "path": "aurora_next/part25",
+        "size": 3500000,
+        "sha256": "65e187bc6d70464f88d52eee2594fec86f9633923debceb0997d2b18a281969e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part25.gz",
+        "packed_size": 636286,
+        "packed_sha256": "b9c84c93b25d0c4171acda31e422830b1693897d8a7e4db4b511bd9156031dca"
+      },
+      {
+        "path": "aurora_next/part26",
+        "size": 3500000,
+        "sha256": "31440c48157f1bab0e734a4d80da018a7a8467f97993672361dd1f2524e6c8b6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part26.gz",
+        "packed_size": 57614,
+        "packed_sha256": "48c783890f7c71c6e78427ac74692ebaf5ce5079afa7c826f947d0141d87c2b3"
+      },
+      {
+        "path": "aurora_next/part27",
+        "size": 3500000,
+        "sha256": "fdb983bd7d2ac530cbfe97e5ab191d24374159308854c42ca0b41c25ab1f7c87",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part27.gz",
+        "packed_size": 501283,
+        "packed_sha256": "e7c396be12529675f26c1ab0c9e29ce09d98b6b8891bde7b3285da2e0167ac53"
+      },
+      {
+        "path": "aurora_next/part28",
+        "size": 3500000,
+        "sha256": "53189fea53cfd4aaaa734a56bfdfd5e3e537621966da5c4fece04c2754a85a77",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part28.gz",
+        "packed_size": 1412297,
+        "packed_sha256": "0e35cc945dc12ddcf77018fe5be25e80c84de87b10d3363bc2d7c1e6f22d40b3"
+      },
+      {
+        "path": "aurora_next/part29",
+        "size": 3500000,
+        "sha256": "38fd0202b81f3c40f55a3019735e68dca8709d53f9f901d25de24914d5076ae4",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part29.gz",
+        "packed_size": 1125863,
+        "packed_sha256": "de1f0d14a9f8b25137a114ee860c180267622f5b59aaa7ac61d69bfe9043baf6"
+      },
+      {
+        "path": "aurora_next/part30",
+        "size": 1312368,
+        "sha256": "bec15a622ba4ea5d2a2bbcdffab65781d0da5b52728c9da26e27db200da1daeb",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Aurora-Launcher-Release/main/launcher/2.1.0/parts/part30.gz",
+        "packed_size": 838724,
+        "packed_sha256": "7b2b4f8e9b0e24c4b977b5a44890bb485060fc0d5f47e87f93da8c4f88794a24"
       }
     ]
   }
