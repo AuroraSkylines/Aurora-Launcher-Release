@@ -1,6 +1,7 @@
 # Aurora Launcher
 
-One launcher for the games by AuroraSkylines: Elmiral, Dustwake, DAMN IT!, Wildborn and Scrapline.
+One launcher for the games by AuroraSkylines: Elmiral, Dustwake, DAMN IT!, Wildborn, Scrapline,
+Pew Pew Duel and Modellbahn-Werkstatt.
 Library, install, update, uninstall, patch notes and play time per game.
 
 ## Download
